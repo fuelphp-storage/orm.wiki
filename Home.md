@@ -1,1 +1,1 @@
-* [Errors](Errors)
+* [Errors](https://github.com/fuelphp/orm/wiki/Errors)
