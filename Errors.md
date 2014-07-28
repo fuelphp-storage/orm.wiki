@@ -7,3 +7,4 @@ List of all known exceptions
  * `ORM-005: Invalid model instance. Expecting [<expected class>] got [<actual class>]`
  * `ORM-006: You must start a query before you can filter it`
  * `ORM-007: [<alias>] is not a known alias`
+ * `ORM-008: Relation [<relation name>] does not exist in [<called class>]`
