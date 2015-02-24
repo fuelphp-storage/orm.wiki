@@ -36,7 +36,7 @@ $builder = new QueryBuilder($connection);
 $provider = new PostProvider($builder);
 ```
 
-Now we have a `Provide` we can start accessing entities, this is done via the `Query` object that you can get via `$provider->getQuery()`. You can use this to perform the usual create/read/update/delete actions.
+Now we have a `Provider` we can start accessing entities, this is done via the `Query` object that you can get via `$provider->getQuery()`. You can use this to perform the usual create/read/update/delete actions.
 
 ```php
 $query = $provider->getQuery();
